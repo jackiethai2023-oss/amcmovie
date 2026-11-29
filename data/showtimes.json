@@ -10,8 +10,6 @@
             "title": "The Further Mis-Adventures of Cliff Booth (2026)",
             "slug": "fandango-248037",
             "showtimes": [
-              "9:00am",
-              "12:25pm",
               "3:50pm",
               "7:15pm",
               "10:45pm"
@@ -346,7 +344,6 @@
             "title": "The Hunger Games: Sunrise on the Reaping (2026)",
             "slug": "fandango-240138",
             "showtimes": [
-              "9:30am",
               "10:15pm"
             ],
             "is_coming_soon": false,
@@ -670,8 +667,6 @@
             "title": "The Further Mis-Adventures of Cliff Booth (2026)",
             "slug": "fandango-248037",
             "showtimes": [
-              "9:00am",
-              "12:30pm",
               "4:00pm",
               "7:30pm",
               "11:00pm"
