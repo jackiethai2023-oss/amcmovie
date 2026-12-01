@@ -10,7 +10,10 @@
             "title": "The Further Mis-Adventures of Cliff Booth (2026)",
             "slug": "fandango-248037",
             "showtimes": [
-              "7:00pm"
+              "11:45am",
+              "3:20pm",
+              "7:00pm",
+              "10:40pm"
             ],
             "is_coming_soon": false,
             "is_70mm": false
@@ -24,7 +27,10 @@
             "title": "The Further Mis-Adventures of Cliff Booth (2026)",
             "slug": "fandango-248037",
             "showtimes": [
-              "7:00pm"
+              "11:45am",
+              "3:20pm",
+              "7:00pm",
+              "10:40pm"
             ],
             "is_coming_soon": false,
             "is_70mm": false
@@ -313,6 +319,7 @@
             "title": "Behemoth! (2026)",
             "slug": "fandango-248128",
             "showtimes": [
+              "9:00am",
               "3:45pm"
             ],
             "is_coming_soon": false,
@@ -322,7 +329,7 @@
             "title": "Spider-Man: \"Brand New\" Brand New Day (2026)",
             "slug": "fandango-248563",
             "showtimes": [
-              "12:00pm"
+              "12:10pm"
             ],
             "is_coming_soon": false,
             "is_70mm": false
@@ -626,7 +633,10 @@
             "title": "The Further Mis-Adventures of Cliff Booth (2026)",
             "slug": "fandango-248037",
             "showtimes": [
-              "7:30pm"
+              "12:20pm",
+              "4:00pm",
+              "7:30pm",
+              "11:00pm"
             ],
             "is_coming_soon": false,
             "is_70mm": false
@@ -640,7 +650,10 @@
             "title": "The Further Mis-Adventures of Cliff Booth (2026)",
             "slug": "fandango-248037",
             "showtimes": [
-              "7:30pm"
+              "12:00pm",
+              "3:40pm",
+              "7:20pm",
+              "10:45pm"
             ],
             "is_coming_soon": false,
             "is_70mm": false
