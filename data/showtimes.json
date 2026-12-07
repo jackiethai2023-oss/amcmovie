@@ -3,20 +3,6 @@
     "name": "Century City IMAX",
     "url": "https://www.amctheatres.com/movie-theatres/los-angeles/amc-century-city-15/showtimes?premium-offering=imax&date=",
     "dates": {
-      "2026-12-06": {
-        "day": "Sunday",
-        "movies": [
-          {
-            "title": "The Further Mis-Adventures of Cliff Booth (2026)",
-            "slug": "fandango-248037",
-            "showtimes": [
-              "10:40pm"
-            ],
-            "is_coming_soon": false,
-            "is_70mm": false
-          }
-        ]
-      },
       "2026-12-12": {
         "day": "Saturday",
         "movies": [
@@ -287,6 +273,10 @@
       "2027-02-27": {
         "day": "Saturday",
         "movies": []
+      },
+      "2027-02-28": {
+        "day": "Sunday",
+        "movies": []
       }
     },
     "source": "Fandango",
@@ -296,20 +286,6 @@
     "name": "Century City Dolby Cinema",
     "url": "https://www.amctheatres.com/movie-theatres/los-angeles/amc-century-city-15/showtimes?premium-offering=dolbycinemaatamcprime&date=",
     "dates": {
-      "2026-12-06": {
-        "day": "Sunday",
-        "movies": [
-          {
-            "title": "Violent Night 2 (2026)",
-            "slug": "fandango-246466",
-            "showtimes": [
-              "9:50pm"
-            ],
-            "is_coming_soon": false,
-            "is_70mm": false
-          }
-        ]
-      },
       "2026-12-12": {
         "day": "Saturday",
         "movies": []
@@ -552,6 +528,10 @@
       "2027-02-27": {
         "day": "Saturday",
         "movies": []
+      },
+      "2027-02-28": {
+        "day": "Sunday",
+        "movies": []
       }
     },
     "source": "Fandango",
@@ -561,20 +541,6 @@
     "name": "Universal CityWalk IMAX",
     "url": "https://www.amctheatres.com/movie-theatres/los-angeles/universal-cinema-amc-at-citywalk-hollywood/showtimes?premium-offering=imax&date=",
     "dates": {
-      "2026-12-06": {
-        "day": "Sunday",
-        "movies": [
-          {
-            "title": "The Further Mis-Adventures of Cliff Booth (2026)",
-            "slug": "fandango-248037",
-            "showtimes": [
-              "10:45pm"
-            ],
-            "is_coming_soon": false,
-            "is_70mm": false
-          }
-        ]
-      },
       "2026-12-12": {
         "day": "Saturday",
         "movies": [
@@ -639,6 +605,7 @@
               "9:25am",
               "12:50pm",
               "4:15pm",
+              "7:40pm",
               "11:05pm"
             ],
             "is_coming_soon": false,
@@ -876,6 +843,10 @@
       },
       "2027-02-27": {
         "day": "Saturday",
+        "movies": []
+      },
+      "2027-02-28": {
+        "day": "Sunday",
         "movies": []
       }
     },
