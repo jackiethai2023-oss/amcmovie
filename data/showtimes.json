@@ -215,11 +215,37 @@
       },
       "2027-01-09": {
         "day": "Saturday",
-        "movies": []
+        "movies": [
+          {
+            "title": "Dune: Part Three (2026)",
+            "slug": "fandango-244800",
+            "showtimes": [
+              "11:00am",
+              "2:30pm",
+              "6:00pm",
+              "9:30pm"
+            ],
+            "is_coming_soon": false,
+            "is_70mm": false
+          }
+        ]
       },
       "2027-01-10": {
         "day": "Sunday",
-        "movies": []
+        "movies": [
+          {
+            "title": "Dune: Part Three (2026)",
+            "slug": "fandango-244800",
+            "showtimes": [
+              "11:00am",
+              "2:30pm",
+              "6:00pm",
+              "9:30pm"
+            ],
+            "is_coming_soon": false,
+            "is_70mm": false
+          }
+        ]
       },
       "2027-01-16": {
         "day": "Saturday",
