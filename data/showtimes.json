@@ -3,20 +3,6 @@
     "name": "Century City IMAX",
     "url": "https://www.amctheatres.com/movie-theatres/los-angeles/amc-century-city-15/showtimes?premium-offering=imax&date=",
     "dates": {
-      "2026-12-12": {
-        "day": "Saturday",
-        "movies": [
-          {
-            "title": "George Michael: The Faith Tour (2026)",
-            "slug": "fandango-247189",
-            "showtimes": [
-              "9:15pm"
-            ],
-            "is_coming_soon": false,
-            "is_70mm": false
-          }
-        ]
-      },
       "2026-12-13": {
         "day": "Sunday",
         "movies": [
@@ -296,6 +282,10 @@
       "2027-02-28": {
         "day": "Sunday",
         "movies": []
+      },
+      "2027-03-06": {
+        "day": "Saturday",
+        "movies": []
       }
     },
     "source": "Fandango",
@@ -305,20 +295,6 @@
     "name": "Century City Dolby Cinema",
     "url": "https://www.amctheatres.com/movie-theatres/los-angeles/amc-century-city-15/showtimes?premium-offering=dolbycinemaatamcprime&date=",
     "dates": {
-      "2026-12-12": {
-        "day": "Saturday",
-        "movies": [
-          {
-            "title": "The Debut (2026)",
-            "slug": "fandango-246303",
-            "showtimes": [
-              "10:15pm"
-            ],
-            "is_coming_soon": false,
-            "is_70mm": false
-          }
-        ]
-      },
       "2026-12-13": {
         "day": "Sunday",
         "movies": [
@@ -581,6 +557,10 @@
       "2027-02-28": {
         "day": "Sunday",
         "movies": []
+      },
+      "2027-03-06": {
+        "day": "Saturday",
+        "movies": []
       }
     },
     "source": "Fandango",
@@ -590,20 +570,6 @@
     "name": "Universal CityWalk IMAX",
     "url": "https://www.amctheatres.com/movie-theatres/los-angeles/universal-cinema-amc-at-citywalk-hollywood/showtimes?premium-offering=imax&date=",
     "dates": {
-      "2026-12-12": {
-        "day": "Saturday",
-        "movies": [
-          {
-            "title": "The Odyssey (2026)",
-            "slug": "fandango-241283",
-            "showtimes": [
-              "10:30pm"
-            ],
-            "is_coming_soon": false,
-            "is_70mm": true
-          }
-        ]
-      },
       "2026-12-13": {
         "day": "Sunday",
         "movies": [
@@ -651,6 +617,7 @@
               "9:25am",
               "12:50pm",
               "4:15pm",
+              "7:40pm",
               "11:05pm"
             ],
             "is_coming_soon": false,
@@ -892,6 +859,10 @@
       },
       "2027-02-28": {
         "day": "Sunday",
+        "movies": []
+      },
+      "2027-03-06": {
+        "day": "Saturday",
         "movies": []
       }
     },
