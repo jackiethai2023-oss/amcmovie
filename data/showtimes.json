@@ -10,18 +10,7 @@
             "title": "George Michael: The Faith Tour (2026)",
             "slug": "fandango-247189",
             "showtimes": [
-              "6:00pm",
               "9:00pm"
-            ],
-            "is_coming_soon": false,
-            "is_70mm": false
-          },
-          {
-            "title": "The Odyssey (2026)",
-            "slug": "fandango-241283",
-            "showtimes": [
-              "10:00am",
-              "2:00pm"
             ],
             "is_coming_soon": false,
             "is_70mm": false
@@ -299,30 +288,10 @@
         "day": "Sunday",
         "movies": [
           {
-            "title": "Mars Attacks!",
-            "slug": "fandango-1453",
-            "showtimes": [
-              "7:00pm"
-            ],
-            "is_coming_soon": false,
-            "is_70mm": false
-          },
-          {
             "title": "The Debut (2026)",
             "slug": "fandango-246303",
             "showtimes": [
-              "9:45am",
-              "12:30pm",
               "10:15pm"
-            ],
-            "is_coming_soon": false,
-            "is_70mm": false
-          },
-          {
-            "title": "Project Hail Mary (2026)",
-            "slug": "fandango-243816",
-            "showtimes": [
-              "3:15pm"
             ],
             "is_coming_soon": false,
             "is_70mm": false
@@ -577,9 +546,6 @@
             "title": "The Odyssey (2026)",
             "slug": "fandango-241283",
             "showtimes": [
-              "10:30am",
-              "2:30pm",
-              "6:30pm",
               "10:30pm"
             ],
             "is_coming_soon": false,
@@ -617,7 +583,6 @@
               "9:25am",
               "12:50pm",
               "4:15pm",
-              "7:40pm",
               "11:05pm"
             ],
             "is_coming_soon": false,
