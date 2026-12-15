@@ -48,10 +48,11 @@
             "title": "Dune: Part Three (2026)",
             "slug": "fandango-244800",
             "showtimes": [
-              "6:00pm",
-              "9:30pm",
+              "7:30am",
               "11:00am",
-              "2:30pm"
+              "2:30pm",
+              "6:00pm",
+              "9:30pm"
             ],
             "is_coming_soon": false,
             "is_70mm": false
@@ -66,6 +67,7 @@
             "title": "Dune: Part Three (2026)",
             "slug": "fandango-244800",
             "showtimes": [
+              "7:30am",
               "11:00am",
               "2:30pm",
               "6:00pm",
@@ -84,6 +86,7 @@
             "title": "Dune: Part Three (2026)",
             "slug": "fandango-244800",
             "showtimes": [
+              "7:30am",
               "11:00am",
               "2:30pm",
               "6:00pm",
@@ -101,6 +104,7 @@
             "title": "Dune: Part Three (2026)",
             "slug": "fandango-244800",
             "showtimes": [
+              "7:30am",
               "11:00am",
               "2:30pm",
               "6:00pm",
@@ -215,11 +219,33 @@
       },
       "2027-01-30": {
         "day": "Saturday",
-        "movies": []
+        "movies": [
+          {
+            "title": "The Prestige: 20th Anniversary (2027)",
+            "slug": "fandango-248847",
+            "showtimes": [
+              "4:00pm",
+              "7:15pm"
+            ],
+            "is_coming_soon": false,
+            "is_70mm": false
+          }
+        ]
       },
       "2027-01-31": {
         "day": "Sunday",
-        "movies": []
+        "movies": [
+          {
+            "title": "The Prestige: 20th Anniversary (2027)",
+            "slug": "fandango-248847",
+            "showtimes": [
+              "4:00pm",
+              "7:15pm"
+            ],
+            "is_coming_soon": false,
+            "is_70mm": false
+          }
+        ]
       },
       "2027-02-06": {
         "day": "Saturday",
@@ -319,10 +345,11 @@
             "title": "Avengers: Doomsday (2026)",
             "slug": "fandango-237176",
             "showtimes": [
-              "6:30pm",
-              "10:15pm",
+              "7:30am",
               "11:00am",
-              "2:45pm"
+              "2:45pm",
+              "6:30pm",
+              "10:15pm"
             ],
             "is_coming_soon": false,
             "is_70mm": false
@@ -337,6 +364,7 @@
             "title": "Avengers: Doomsday (2026)",
             "slug": "fandango-237176",
             "showtimes": [
+              "7:30am",
               "11:00am",
               "2:45pm",
               "6:30pm",
@@ -355,6 +383,7 @@
             "title": "Avengers: Doomsday (2026)",
             "slug": "fandango-237176",
             "showtimes": [
+              "7:30am",
               "11:00am",
               "2:45pm",
               "6:30pm",
@@ -372,6 +401,7 @@
             "title": "Avengers: Doomsday (2026)",
             "slug": "fandango-237176",
             "showtimes": [
+              "7:30am",
               "11:00am",
               "2:45pm",
               "6:30pm",
@@ -530,6 +560,7 @@
               "9:25am",
               "12:50pm",
               "4:15pm",
+              "7:40pm",
               "11:05pm",
               "2:30am (+1 day)"
             ],
