@@ -713,12 +713,12 @@
             "title": "Dune: Part Three (2026)",
             "slug": "fandango-244800",
             "showtimes": [
-              "11:05pm",
               "6:00am",
               "9:25am",
               "12:50pm",
               "4:15pm",
-              "7:40pm"
+              "7:40pm",
+              "11:05pm"
             ],
             "is_coming_soon": false,
             "is_70mm": true
