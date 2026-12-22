@@ -410,11 +410,37 @@
       },
       "2027-01-09": {
         "day": "Saturday",
-        "movies": []
+        "movies": [
+          {
+            "title": "Avengers: Doomsday (2026)",
+            "slug": "fandango-237176",
+            "showtimes": [
+              "11:30am",
+              "3:15pm",
+              "10:00pm"
+            ],
+            "is_coming_soon": false,
+            "is_70mm": false
+          }
+        ]
       },
       "2027-01-10": {
         "day": "Sunday",
-        "movies": []
+        "movies": [
+          {
+            "title": "Avengers: Doomsday (2026)",
+            "slug": "fandango-237176",
+            "showtimes": [
+              "9:00am",
+              "12:30pm",
+              "4:00pm",
+              "7:30pm",
+              "11:00pm"
+            ],
+            "is_coming_soon": false,
+            "is_70mm": false
+          }
+        ]
       },
       "2027-01-16": {
         "day": "Saturday",
