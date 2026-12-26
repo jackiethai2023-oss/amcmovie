@@ -1,10 +1,10 @@
 {
   "status": "ok",
-  "attempted_at": "2026-12-25T20:01:23.533596-08:00",
-  "last_successful_at": "2026-12-25T20:02:40.862027-08:00",
+  "attempted_at": "2026-12-26T03:23:24.082916-08:00",
+  "last_successful_at": "2026-12-26T03:24:45.610541-08:00",
   "message": "Showtimes updated successfully.",
   "failed_requests": 0,
-  "successful_requests": 81,
+  "successful_requests": 78,
   "stale": false,
   "source": "Fandango"
 }
