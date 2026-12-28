@@ -266,6 +266,15 @@
         "day": "Saturday",
         "movies": [
           {
+            "title": "The Beekeeper 2 Early Access (2027)",
+            "slug": "fandango-248936",
+            "showtimes": [
+              "7:00pm"
+            ],
+            "is_coming_soon": false,
+            "is_70mm": false
+          },
+          {
             "title": "Avengers: Doomsday (2026)",
             "slug": "fandango-237176",
             "showtimes": [
