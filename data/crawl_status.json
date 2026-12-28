@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "attempted_at": "2026-12-27T14:48:07.330516-08:00",
-  "last_successful_at": "2026-12-27T14:49:34.174539-08:00",
+  "attempted_at": "2026-12-27T18:46:34.885162-08:00",
+  "last_successful_at": "2026-12-27T18:47:39.652995-08:00",
   "message": "Showtimes updated successfully.",
   "failed_requests": 0,
   "successful_requests": 78,
