@@ -10,7 +10,6 @@
             "title": "Dune: Part Three (2026)",
             "slug": "fandango-244800",
             "showtimes": [
-              "2:30pm",
               "6:00pm",
               "9:30pm"
             ],
@@ -82,8 +81,7 @@
             "showtimes": [
               "11:00am",
               "2:30pm",
-              "6:00pm",
-              "9:30pm"
+              "6:00pm"
             ],
             "is_coming_soon": false,
             "is_70mm": false
@@ -212,7 +210,6 @@
             "title": "Avengers: Doomsday (2026)",
             "slug": "fandango-237176",
             "showtimes": [
-              "2:45pm",
               "6:30pm",
               "10:15pm"
             ],
@@ -292,9 +289,7 @@
             "showtimes": [
               "9:00am",
               "12:30pm",
-              "4:00pm",
-              "7:30pm",
-              "11:00pm"
+              "4:00pm"
             ],
             "is_coming_soon": false,
             "is_70mm": false
@@ -401,8 +396,6 @@
             "title": "Dune: Part Three (2026)",
             "slug": "fandango-244800",
             "showtimes": [
-              "12:50pm",
-              "4:15pm",
               "7:40pm",
               "11:05pm",
               "2:30am (+1 day)"
