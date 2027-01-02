@@ -3,21 +3,6 @@
     "name": "Century City IMAX",
     "url": "https://www.amctheatres.com/movie-theatres/los-angeles/amc-century-city-15/showtimes?premium-offering=imax&date=",
     "dates": {
-      "2027-01-01": {
-        "day": "Friday",
-        "movies": [
-          {
-            "title": "Dune: Part Three (2026)",
-            "slug": "fandango-244800",
-            "showtimes": [
-              "9:30pm"
-            ],
-            "is_coming_soon": false,
-            "is_70mm": false
-          }
-        ],
-        "holiday": "New Year's Day"
-      },
       "2027-01-02": {
         "day": "Saturday",
         "movies": [
@@ -193,6 +178,11 @@
       "2027-03-21": {
         "day": "Sunday",
         "movies": []
+      },
+      "2027-03-26": {
+        "day": "Friday",
+        "movies": [],
+        "holiday": "Good Friday"
       }
     },
     "source": "Fandango",
@@ -202,21 +192,6 @@
     "name": "Century City Dolby Cinema",
     "url": "https://www.amctheatres.com/movie-theatres/los-angeles/amc-century-city-15/showtimes?premium-offering=dolbycinemaatamcprime&date=",
     "dates": {
-      "2027-01-01": {
-        "day": "Friday",
-        "movies": [
-          {
-            "title": "Avengers: Doomsday (2026)",
-            "slug": "fandango-237176",
-            "showtimes": [
-              "10:15pm"
-            ],
-            "is_coming_soon": false,
-            "is_70mm": false
-          }
-        ],
-        "holiday": "New Year's Day"
-      },
       "2027-01-02": {
         "day": "Saturday",
         "movies": [
@@ -378,6 +353,11 @@
       "2027-03-21": {
         "day": "Sunday",
         "movies": []
+      },
+      "2027-03-26": {
+        "day": "Friday",
+        "movies": [],
+        "holiday": "Good Friday"
       }
     },
     "source": "Fandango",
@@ -387,22 +367,6 @@
     "name": "Universal CityWalk IMAX",
     "url": "https://www.amctheatres.com/movie-theatres/los-angeles/universal-cinema-amc-at-citywalk-hollywood/showtimes?premium-offering=imax&date=",
     "dates": {
-      "2027-01-01": {
-        "day": "Friday",
-        "movies": [
-          {
-            "title": "Dune: Part Three (2026)",
-            "slug": "fandango-244800",
-            "showtimes": [
-              "11:05pm",
-              "2:30am (+1 day)"
-            ],
-            "is_coming_soon": false,
-            "is_70mm": true
-          }
-        ],
-        "holiday": "New Year's Day"
-      },
       "2027-01-02": {
         "day": "Saturday",
         "movies": [
@@ -562,6 +526,11 @@
       "2027-03-21": {
         "day": "Sunday",
         "movies": []
+      },
+      "2027-03-26": {
+        "day": "Friday",
+        "movies": [],
+        "holiday": "Good Friday"
       }
     },
     "source": "Fandango",
